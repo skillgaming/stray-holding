@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stray · Malta and Gozo, opening spring 2027</title>
-<meta name="description" content="Stray is a guide to Malta and Gozo, where locals meet travellers. Opening spring 2027.">
+<title>Stray · Where locals meet travellers in Malta and Gozo</title>
+<meta name="description" content="Stray is a guide to Malta and Gozo, where locals meet travellers: places with character, events, and Stray Pass perks. Run by Stray Lifestyle Ltd.">
 <meta name="theme-color" content="#0A1A30">
 <link rel="icon" href="stray-monogram-gold.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/marcellus-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -26,14 +26,17 @@ a:focus-visible{outline:3px solid var(--glacier);outline-offset:3px;text-decorat
 
 header img{display:block;width:clamp(150px,22vw,240px);height:auto}
 
-main{flex:1;display:flex;flex-direction:column;justify-content:center;max-width:44rem;padding:clamp(48px,10vh,120px) 0 clamp(40px,8vh,96px)}
+main{flex:1;max-width:68rem;padding:clamp(48px,10vh,120px) 0 clamp(64px,10vh,120px)}
 h1{max-width:14em;font-weight:400;font-size:clamp(34px,5.4vw,64px);line-height:1.08;letter-spacing:-.005em}
 .when{max-width:30em;margin-top:.9em;font-size:clamp(19px,2vw,23px);line-height:1.45;color:var(--mist)}
 .hand{font-family:"Caveat",cursive;font-size:clamp(24px,2.6vw,30px);line-height:1.2;color:var(--stone);margin-top:1.6em;transform:rotate(-2deg);transform-origin:left}
 
-.talk{margin-top:clamp(36px,6vh,64px);display:grid;gap:18px;font-size:18px;line-height:1.55;max-width:46ch}
-.talk p{color:var(--mist)}
-.talk a{color:var(--stone)}
+.cols{margin-top:clamp(56px,9vh,96px);padding-top:28px;border-top:1px solid var(--line)}
+h2{font-weight:400;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:28px 40px}
+h3{font-weight:400;font-size:24px;line-height:1.2;margin-bottom:10px}
+.grid p,.body{font-size:18px;line-height:1.55;color:var(--mist);max-width:46ch}
+.body a{color:var(--stone)}
 
 /* The sitting cat on the wall: the bottom rule is the wall, the company details sit beneath it. */
 footer{position:relative;margin:0 calc(-1 * clamp(20px,6vw,96px));padding:18px clamp(20px,6vw,96px) 22px;border-top:1px solid var(--line);
@@ -57,13 +60,29 @@ footer p{max-width:72ch}
 </header>
 
 <main>
-  <h1>A guide to Malta and Gozo, where locals meet travellers.</h1>
-  <p class="when">Places worth a detour, and the people who know them. Opening spring 2027.</p>
+  <h1>Where locals meet travellers.</h1>
+  <p class="when">Stray is a guide to Malta and Gozo: places with character, people worth meeting, plans worth straying for.</p>
   <p class="hand">Reviewed by locals. Found by chance.</p>
 
-  <div class="talk">
-    <p>Run a restaurant, bar, hotel, studio or something else worth finding in Malta or Gozo? We’d like to hear from you before we open: <a href="mailto:hello@stray.cool">hello@stray.cool</a></p>
-  </div>
+  <section class="cols" aria-labelledby="what">
+    <h2 id="what">What Stray is</h2>
+    <div class="grid">
+      <div><h3>Places</h3><p>Restaurants, bars, cafés, hotels, studios and shops, chosen and reviewed by people who live here and people passing through.</p></div>
+      <div><h3>What’s on</h3><p>Dinners, tastings, walks and nights out, with tickets and table requests booked through Stray.</p></div>
+      <div><h3>Stray Pass</h3><p>A monthly membership with perks at the places on Stray, shown at the door from your phone.</p></div>
+      <div><h3>For places</h3><p>Venues list their place on Stray, run their own events and offer perks to members. Write to us to list yours.</p></div>
+    </div>
+  </section>
+
+  <section class="cols" aria-labelledby="who">
+    <h2 id="who">Who we are</h2>
+    <p class="body">Stray was founded by Hayley and Kathryn and is run by Stray Lifestyle Ltd. We’re starting in Malta and Gozo, with more cities to follow.</p>
+  </section>
+
+  <section class="cols" aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <p class="body">For anything at all, from listing your place to working with us: <a href="mailto:hello@stray.cool">hello@stray.cool</a></p>
+  </section>
 </main>
 
 <footer>
