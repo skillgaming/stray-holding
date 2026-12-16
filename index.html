@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stray · Malta and Gozo, opening spring 2027</title>
+<meta name="description" content="Stray is a guide to Malta and Gozo, where locals meet travellers. Opening spring 2027.">
+<meta name="theme-color" content="#0A1A30">
+<link rel="icon" href="stray-monogram-gold.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/marcellus-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Marcellus";src:url("fonts/marcellus-latin.woff2") format("woff2");font-display:swap;
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Marcellus";src:url("fonts/marcellus-latin-ext.woff2") format("woff2");font-display:swap;
+  unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Caveat";src:url("fonts/caveat-latin.woff2") format("woff2");font-display:swap}
+
+:root{--navy:#0A1A30;--gold:#C2A25A;--stone:#F4F2EC;--mist:#B2BED6;--glacier:#114F99;--line:rgba(244,242,236,.22)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--navy);color:var(--stone);-webkit-text-size-adjust:100%}
+body{font-family:"Marcellus",Georgia,serif;font-weight:400;min-height:100svh;display:flex;flex-direction:column;
+  padding:clamp(24px,5vw,64px) clamp(20px,6vw,96px) 0}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{color:var(--gold)}
+a:focus-visible{outline:3px solid var(--glacier);outline-offset:3px;text-decoration:none}
+
+header img{display:block;width:clamp(150px,22vw,240px);height:auto}
+
+main{flex:1;display:flex;flex-direction:column;justify-content:center;max-width:44rem;padding:clamp(48px,10vh,120px) 0 clamp(40px,8vh,96px)}
+h1{max-width:14em;font-weight:400;font-size:clamp(34px,5.4vw,64px);line-height:1.08;letter-spacing:-.005em}
+.when{max-width:30em;margin-top:.9em;font-size:clamp(19px,2vw,23px);line-height:1.45;color:var(--mist)}
+.hand{font-family:"Caveat",cursive;font-size:clamp(24px,2.6vw,30px);line-height:1.2;color:var(--stone);margin-top:1.6em;transform:rotate(-2deg);transform-origin:left}
+
+.talk{margin-top:clamp(36px,6vh,64px);display:grid;gap:18px;font-size:18px;line-height:1.55;max-width:46ch}
+.talk p{color:var(--mist)}
+.talk a{color:var(--stone)}
+
+/* The sitting cat on the wall: the bottom rule is the wall, the company details sit beneath it. */
+footer{position:relative;margin:0 calc(-1 * clamp(20px,6vw,96px));padding:18px clamp(20px,6vw,96px) 22px;border-top:1px solid var(--line);
+  font-size:14px;line-height:1.6;color:rgba(244,242,236,.72)}
+footer .cat{position:absolute;right:clamp(20px,8vw,140px);bottom:100%;width:clamp(74px,9vw,118px);height:auto;display:block}
+footer p{max-width:72ch}
+
+@media (max-width:520px){
+  main{padding-bottom:110px}
+  footer .cat{right:20px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .cat{animation:settle 1.2s cubic-bezier(.2,.7,.2,1) .4s both}
+  @keyframes settle{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="stray-wordmark-gold.svg" alt="Stray" width="240" height="130">
+</header>
+
+<main>
+  <h1>A guide to Malta and Gozo, where locals meet travellers.</h1>
+  <p class="when">Places worth a detour, and the people who know them. Opening spring 2027.</p>
+  <p class="hand">Reviewed by locals. Found by chance.</p>
+
+  <div class="talk">
+    <p>Run a restaurant, bar, hotel, studio or something else worth finding in Malta or Gozo? We’d like to hear from you before we open: <a href="mailto:hello@stray.cool">hello@stray.cool</a></p>
+  </div>
+</main>
+
+<footer>
+  <img class="cat" src="stray-cat-gold.svg" alt="" width="118" height="136">
+  <p>Stray is run by Stray Lifestyle Ltd, a company registered in England and Wales, number 17631106. Registered office: 20 Wenlock Road, London, N1 7GU. Contact: <a href="mailto:hello@stray.cool">hello@stray.cool</a></p>
+</footer>
+</body>
+</html>
